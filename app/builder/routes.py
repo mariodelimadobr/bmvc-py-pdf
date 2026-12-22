@@ -13,6 +13,14 @@ routes = [
         "output": {"path": ""},
     },
     {
+        "app": "ProjectTree",
+        "title": "Project Tree Generate",
+        "about": "Gera a árvore do projeto num arquivo .md",
+        "script": str(BASE_DIR / "app" / "builder" / "tree.py"),
+        "input": {"path": ""},
+        "output": {"path": str(BASE_DIR)},
+    },
+    {
         "app": "PDFCompress",
         "title": "PDF - Compress PDF Files",
         "about": "Comprime e reduz o tamanho de arquivos PDF através da rasterização de páginas e otimização JPEG.",
@@ -59,21 +67,5 @@ routes = [
         "script": str(BASE_DIR / "app" / "model" / "pdf_zip" / "app.py"),
         "input": {"path": str(BASE_DIR / "data" / "input" / "pdf_zip")},
         "output": {"path": str(BASE_DIR / "data" / "output" / "pdf_zip")},
-    },
-    {
-        "app": "SendMailTranslate",
-        "title": "Mail - Send Translated Emails (SMTP)",
-        "about": "Envia e-mails personalizados e traduzidos automaticamente para múltiplos idiomas a partir de um CSV.",
-        "script": str(BASE_DIR / "app" / "model" / "send_mail_translate" / "app.py"),
-        "input": {"path": ""},
-        "output": {"path": ""},
-    },
-    {
-        "app": "YouTubeTranscriptionExtractor",
-        "title": "YouTube - Extract & Translate Transcripts",
-        "about": "Extrai e opcionalmente traduz transcrições de vídeos do YouTube a partir de videos.json ou videos.csv.",
-        "script": str(BASE_DIR / "app" / "model" / "youtube_transcript" / "app.py"),
-        "input": {"path": str(BASE_DIR / "data" / "input" / "youtube_transcript")},
-        "output": {"path": str(BASE_DIR / "data" / "output" / "youtube_transcript")},
     },
 ]

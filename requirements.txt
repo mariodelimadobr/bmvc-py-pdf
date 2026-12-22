@@ -2,8 +2,5 @@ requests
 beautifulsoup4
 PyMuPDF
 Pillow
-PyPDF2
 pypdf
 cryptography>=3.1
-youtube-transcript-api
-deep-translator
